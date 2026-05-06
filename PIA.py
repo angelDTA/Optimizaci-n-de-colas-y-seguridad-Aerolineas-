@@ -1,3 +1,11 @@
+# ================= LIBRERÍAS =================
+# simpy -> NECESITA INSTALARSE
+# Comando: pip install simpy
+
+# random -> VIENE INCLUIDA en Python (no instalar)
+# statistics -> VIENE INCLUIDA en Python (no instalar)
+# collections -> VIENE INCLUIDA en Python (no instalar)
+
 import simpy
 import random
 import statistics
